@@ -12,31 +12,43 @@ h1{line-height:1.2} h2{margin-top:2rem} footer{margin-top:3rem;font-size:.9rem;o
 </head>
 <body>
 <h1>Privacy Policy for NIB - Keyboard</h1>
-<p>Last updated: 28 December 2026 · <a href="datenschutz.html">Deutsch</a></p>
+<p>Last updated: 29 December 2026 · <a href="datenschutz.html">Deutsch</a></p>
 <h2>Controller</h2>
 <p>Henry Milleville<br>Klettenberggürtel 56a<br>50939 Köln<br>Germany<br>Email: <a href="mailto:nib@67z.eu">nib@67z.eu</a></p>
 <h2>In short</h2>
-<p>The developer operates no server for this app and receives nothing you type. There is no analytics, advertising or tracking. Text leaves your iPhone only when you start an AI feature with an online provider, or if you share something yourself.</p>
+<p>The developer operates no server for this app and receives nothing you type. There is no analytics, advertising or tracking. Text leaves your iPhone only when you start an AI feature with an online provider, or if you share something yourself. With iCloud sync on (the default), your settings and what the keyboard has learned, including single words, are also stored in your own iCloud, where we have no access.</p>
 <h2>Typing</h2>
 <p>Suggestions, autocorrect, swipe typing and the emoji search run on your iPhone. The keyboard asks iOS for your contact names and text shortcuts to suggest them; they are only held in memory, never stored or sent.</p>
 <h2>Full Access</h2>
 <p>Typing works without Full Access. Full Access is needed for online AI features, for learning from your typing and for haptic feedback.</p>
 <h2>What is stored on your iPhone</h2>
 <ul>
-<li>Your settings, writing profiles and words you told the keyboard to keep. These may be part of your device backup.</li>
-<li>If learning is on: word pairs you often type, an average of where your finger lands on each key, and corrections (the recognised and the wanted word, language, count and date). This learned data and your learned words can be part of your own device backup (iCloud or computer), so it is still there after you change phones; it is not sent to us or anyone else. You can turn learning off and delete this data in the app; older backups keep it until you replace or delete them.</li>
-<li>Your own e-mail addresses, if you enter them in the app, so the keyboard can offer them. Not included in backups.</li>
+<li>Your settings, writing styles and learned words: words you add yourself and unknown words you wrote the same way three times. Until then the keyboard counts such words, for at most 60 days. All this may be part of your device backup.</li>
+<li>If learning is on: word pairs you often type, an average of where your finger lands on each key, and corrections (the recognised and the wanted word, language, count and date). This learned data and your learned words can be part of your own device backup (iCloud or computer), so it is still there after you change phones; apart from iCloud sync (see below) it is not sent anywhere. You can turn learning off and delete this data in the app; older backups keep it until you replace or delete them.</li>
+<li>Your own e-mail addresses, if you enter them in the app, so the keyboard can offer them. Not included in device backups, but part of iCloud sync (see below).</li>
 <li>Your API keys, in the iOS Keychain. If iCloud Keychain is on, Apple syncs them end-to-end encrypted between your devices, and replacing or deleting a key applies to all of them. Otherwise they stay on this device.</li>
 <li>Only if you turn on the recognition check (off by default): wrongly recognised words, the word before, finger positions and the date, at most 500 entries and 14 days. It stays on the iPhone unless you share it or send it to your AI provider as described below.</li>
 </ul>
-<p>Nothing is learned in password, code and card number fields. Deleting the app removes its files; Keychain entries may remain until you remove the keys in the app.</p>
+<p>Nothing is learned in password, code and card number fields. Deleting the app removes its files on the device; data in iCloud and Keychain entries may remain, so delete learned data and keys in the app first if you want them gone.</p>
+<h2>iCloud sync</h2>
+<p>iCloud sync is on from the first start, so that all your devices signed in to the same Apple Account work the same way. The app (not the keyboard) then stores the following in your own iCloud:</p>
+<ul>
+<li>settings, languages, chosen AI providers and models, address and model of another provider, and which providers you agreed to send text to</li>
+<li>your writing styles with their instructions</li>
+<li>your own e-mail addresses entered in the app</li>
+<li>recently used emojis</li>
+<li>learned words, word pairs and corrections</li>
+<li>for which AI providers a key is stored on which of your devices (with a random device identifier), never the key itself</li>
+</ul>
+<p>Not synced: the texts you write, finger positions and the recognition check. API keys are synced only by iCloud Keychain, independently of this switch.</p>
+<p>Apple transfers and stores this data encrypted and processes it under its own privacy policy. We have no access to it. You can turn sync off at any time in the app under “iCloud-Abgleich”; what is already in iCloud then stays there. What you delete in the app while sync is on is also deleted on your other devices once you open the app there. So that it does not come back from another device, iCloud keeps a note of the deletion for up to 400 days, which for learned words and corrections contains the word itself.</p>
 <h2>AI features (optional)</h2>
 <p>When you tap Correct, Improve or Translate, the selected text, or otherwise the whole text in the text field (long texts in several parts), is sent together with the instruction directly from your iPhone to the provider you chose: Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini) or another OpenAI-compatible service whose address you enter. These providers need your own API key. They process the data under their own terms and privacy policies, possibly outside the EU, for example in the USA. These features are blocked in password, code and card number fields.</p>
 <p><b>Analysing recognition errors</b> (off by default): in the app you can send the collected wrongly recognised words to your provider. You see everything first and confirm each time. It contains the language, typed or swiped, the word before, and the recognised and the wanted word.</p>
 <p><b>Connection test and model list:</b> the app contacts the providers for which you entered a key to test the connection and to fetch the list of models. None of your text is sent.</p>
 <p><b>Apple:</b> if you choose Apple (Apple Intelligence or Apple Translation), the text is processed on your iPhone. Apple states that it may collect usage data about translations, such as the app and the languages, but not the text.</p>
 <h2>Legal basis, retention and deletion</h2>
-<p>Processing happens at your request and with your consent (Art. 6(1)(a) and (b) GDPR). You can withdraw consent at any time by not using a feature, turning it off, removing your keys, revoking Full Access or deleting the app. Data held by an AI provider or Apple is deleted there. If you email us, your message is used only to answer it and is deleted when no longer needed.</p>
+<p>Processing happens at your request and with your consent (Art. 6(1)(a) and (b) GDPR). You can withdraw consent at any time by not using a feature, turning it off (including iCloud sync), removing your keys, revoking Full Access or deleting the app. Data held by an AI provider or Apple is deleted there. If you email us, your message is used only to answer it and is deleted when no longer needed.</p>
 <h2>Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction, data portability and objection, and to complain to a supervisory authority, for example the Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
 <h2>This website</h2>
